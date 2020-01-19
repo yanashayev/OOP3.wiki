@@ -7,6 +7,6 @@ The project contains 5 packeges :
 
 * GUI - where you can find a manual how to display and use the GUI. [More about GUI](https://github.com/yanashayev/OOP3/wiki/GUI)
 
-* Utils - Where you can find the additional classes was used in the project. [More about Utils ](https://github.com/annagitel/OOP2/wiki/Utils)
+* Utils - Where you can find the additional classes was used in the project. [More about Utils ](https://github.com/yanashayev/OOP3/wiki/Utils)
 
-* gameClient - where you came find all the classes that were used in the game  [More about GUI](https://github.com/yanashayev/OOP3/wiki/Game-Client)
+* gameClient - where you came find all the classes that were used in the game  [More about Game Client](https://github.com/yanashayev/OOP3/wiki/Game-Client)
